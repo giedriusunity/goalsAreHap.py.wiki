@@ -2,6 +2,7 @@ If you've somehow stumbled upon this page, you will likely find no use for it.
 
 Dependencies:
 Python 3.7+: https://www.python.org/downloads/
+
 Google Sheets Api package: pip install --upgrade google-api-python-client oauth2client 
 
 To use:
