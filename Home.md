@@ -8,7 +8,8 @@ Google Sheets Api package: pip install --upgrade google-api-python-client oauth2
 To use:
 1. Download repository(duh)
 2. Upload the Template.xlsx to your google drive
-3. Follow directions in the "Turn on the Google Sheets API" section https://developers.google.com/sheets/api/quickstart/python (use a personal account)
-4. Move that file to where you downloaded the repository
-5. Fill the (read through and rename this file to 'keyValues') according to the given instructions
-6. Run the program in cmd/powershell - python goalsAreHap.py
+3. Set it's status to public and editable by anyone
+4. Follow directions in the "Turn on the Google Sheets API" section https://developers.google.com/sheets/api/quickstart/python (use a personal account)
+5. Move that file to where you downloaded the repository
+6. Fill the (read through and rename this file to 'keyValues') according to the given instructions
+7. Run the program in cmd/powershell - python goalsAreHap.py
